@@ -1,0 +1,56 @@
+# Saad Fikri
+
+**Senior Software Engineer — Java · Rust · React · Python | Quality Architect | Azure Cloud**
+_Building enterprise-grade quality engineering platforms and test infrastructure at scale_
+
+[![GitHub followers](https://img.shields.io/github/followers/saadfikri?style=flat&logo=github&label=Follow)](https://github.com/saadfikri)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-saadfikri-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/saadfikri)
+[![Email](https://img.shields.io/badge/Email-ss.fikri%40gmail.com-EA4335?style=flat&logo=gmail)](mailto:ss.fikri@gmail.com)
+
+---
+
+### About
+
+Senior Software Engineer and Quality Architect with deep expertise in Java, Rust, React, and Python. Designing and delivering enterprise platforms, test infrastructure, and CI/CD pipelines on Azure Cloud. Passionate about bridging the gap between development speed and software reliability through tooling, observability, and intelligent test orchestration.
+
+---
+
+### Production Flagships
+
+| Project | Description |
+|---|---|
+| **[OpenQualityHub](https://github.com/saadfikri/OpenQualityHub)** | Open-source Quality Engineering & Test Management Platform — multi-framework test orchestration, AI-powered failure analysis, device compatibility matrix, and CI/CD webhook integrations |
+
+---
+
+### Tech Stack
+
+```text
+Languages      : Java 21, Rust, Python, TypeScript, JavaScript, SQL
+Backend        : Spring Boot 3, Spring Security, JPA/Hibernate, Flyway, MapStruct, Caffeine
+Frontend       : React 19, Tailwind CSS, Vite, Recharts, React Query
+Cloud          : Microsoft Azure, Docker, GitHub Actions
+Database       : PostgreSQL 17, Native SQL Analytics, JSONB, Partial Indexes
+Testing        : JUnit 5, Mockito, Playwright, JaCoCo, Maestro
+Architecture   : REST APIs, JWT/RBAC, HMAC Webhooks, Strategy Pattern, Streaming Exports
+```
+
+---
+
+### Core Expertise
+
+- **Software Engineering** — Java, Rust, Python, and React at enterprise scale
+- **Quality Architecture** — Test strategy design, framework selection, coverage optimization
+- **Test Automation** — Multi-framework orchestration (JUnit, Playwright, Cypress, TestNG, WebdriverIO, Maestro)
+- **Cloud & CI/CD** — Azure infrastructure, pipeline design, webhook integrations, automated quality gates
+- **Platform Engineering** — Building internal tools that scale QA across teams and projects
+- **Performance** — Caching strategies, query optimization, lazy loading, streaming at scale
+
+---
+
+### GitHub Stats
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=saadfikri&show_icons=true&theme=default&hide_border=true&count_private=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saadfikri&layout=compact&theme=default&hide_border=true" alt="Top Languages" height="165" />
+</p>
