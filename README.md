@@ -21,6 +21,7 @@ Senior Software Engineer and Quality Architect with deep expertise in Java, Rust
 |---|---|
 | **[OpenQualityHub](https://github.com/saadfikri/OpenQualityHub)** | Open-source Quality Engineering & Test Management Platform — multi-framework test orchestration, AI-powered failure analysis, device compatibility matrix, and CI/CD webhook integrations |
 | **[rattle-mac](https://github.com/saadfikri/rattle-mac)** | Run Rattle on macOS Apple Silicon — native ARM64 toolchain with pre-compiled stdlib, 1.1s builds, 4-step direct pipeline bypassing selfbuild.py |
+| **[rattle-mac VS Code](https://marketplace.visualstudio.com/items?itemName=saadfikri.rattle-mac)** | VS Code extension for Rattle – syntax highlighting, inline diagnostics, snippets, one-click build/run on macOS |
 
 ---
 
